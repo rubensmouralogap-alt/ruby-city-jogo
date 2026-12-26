@@ -1,0 +1,12 @@
+{
+	"versao": "0.6.0",
+	"motor": "4.8.0",
+	"arquivo": "RubyCity-0.6.0.pck",
+	"tamanho": 3997536,
+	"sha256": "d061a96851c67aa2b22a8ba87ba04e1c8df78ffb54464c88e9b2e732c405fdac",
+	"novidades": {
+		"pt_BR": "Carros com modelos novos e avisos de moradores mais calmos.",
+		"en": "New car models and calmer resident alerts.",
+		"zh_CN": "全新的汽车模型，市民提示更少、更清晰。"
+	}
+}
