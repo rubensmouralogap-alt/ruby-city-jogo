@@ -1,12 +1,12 @@
 {
-	"versao": "0.9.0",
+	"versao": "0.11.0",
 	"motor": "4.8.0",
-	"arquivo": "RubyCity-0.9.0.pck",
-	"tamanho": 4089024,
-	"sha256": "a9d4767e54949a9fa4c5868363c90f432e15cffc7ee6955bf8ae205bc852b9ef",
+	"arquivo": "RubyCity-0.11.0.pck",
+	"tamanho": 4126292,
+	"sha256": "f02ecdf95529e18b0e27952f3dfff19d5ef431b21cd716e83c483df8a11f5081",
 	"novidades": {
-		"pt_BR": "Hora do pico com filas de verdade, obras sugeridas para o trânsito, mover cruzamentos, trevos prontos e água mais limpa.",
-		"en": "Rush hour with real queues, suggested road fixes, movable junctions, ready-made interchanges and cleaner water.",
-		"zh_CN": "高峰时段会真正堵车，并给出道路改造建议；可以移动路口，新增现成立交桥，水更干净。"
+		"pt_BR": "Caminhões de lixo de verdade, e a prefeitura tem custo: cada morador acima de 1.000 custa 7 rubis por mês.",
+		"en": "Real garbage trucks, and city hall now has a cost: each resident above 1,000 costs 7 rubies a month.",
+		"zh_CN": "真正的垃圾车上路收垃圾；城市管理开始收费：超过 1000 名居民后，每多一人每月 7 露比。"
 	}
 }
