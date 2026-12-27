@@ -1,12 +1,12 @@
 {
-	"versao": "0.13.0",
+	"versao": "0.14.0",
 	"motor": "4.8.0",
-	"arquivo": "RubyCity-0.13.0.pck",
-	"tamanho": 4438828,
-	"sha256": "1c8c3098142ae9075c3638308f87aeae81a7a8d0380103301adbb851468e37b6",
+	"arquivo": "RubyCity-0.14.0.pck",
+	"tamanho": 4469148,
+	"sha256": "965c59f611412849f3b3ecfbfb7cfa79d49989b1965bfe231a9bd25f4d58d799",
 	"novidades": {
-		"pt_BR": "Pessoas andando na cidade, serviços grandes e protegidos, cruzamentos editados via por via e clique nos serviços com a Info.",
-		"en": "People walking in the city, large and protected services, intersections edited approach by approach, and service clicks that open the Info view.",
-		"zh_CN": "城市里有了行人，服务建筑更大且受保护，路口可逐个入口编辑，点击服务建筑会打开信息视图。"
+		"pt_BR": "Ver a cidade de dentro do carro, coleta de lixo melhor, esvaziar aterro e mover serviços.",
+		"en": "See the city from inside a car, better garbage collection, emptying landfills and moving services.",
+		"zh_CN": "车内视角看城市，垃圾收集更高效，可清空填埋场，也可移动服务建筑。"
 	}
 }
