@@ -1,12 +1,12 @@
 {
-	"versao": "0.14.0",
+	"versao": "0.14.1",
 	"motor": "4.8.0",
-	"arquivo": "RubyCity-0.14.0.pck",
-	"tamanho": 4469148,
-	"sha256": "965c59f611412849f3b3ecfbfb7cfa79d49989b1965bfe231a9bd25f4d58d799",
+	"arquivo": "RubyCity-0.14.1.pck",
+	"tamanho": 4469980,
+	"sha256": "c42d31be781d24b8fbb44ab95c5a37ab43c73a2c6c782441ad868deef9ff0357",
 	"novidades": {
-		"pt_BR": "Ver a cidade de dentro do carro, coleta de lixo melhor, esvaziar aterro e mover serviços.",
-		"en": "See the city from inside a car, better garbage collection, emptying landfills and moving services.",
-		"zh_CN": "车内视角看城市，垃圾收集更高效，可清空填埋场，也可移动服务建筑。"
+		"pt_BR": "Clicar num carro volta a abrir só o cartão dele. A visão de dentro fica no botão Ver de dentro.",
+		"en": "Clicking a car only opens its card again. The inside view is on the Ride inside button.",
+		"zh_CN": "点击车辆又只会打开它的卡片。车内视角请用“车内视角”按钮。"
 	}
 }
