@@ -1,12 +1,12 @@
 {
-	"versao": "0.12.0",
+	"versao": "0.13.0",
 	"motor": "4.8.0",
-	"arquivo": "RubyCity-0.12.0.pck",
-	"tamanho": 4250132,
-	"sha256": "cc86bb4d1076d471d02f36a7ebd1877e011633c2a4ba01e5888a0af6a492c4e0",
+	"arquivo": "RubyCity-0.13.0.pck",
+	"tamanho": 4438828,
+	"sha256": "1c8c3098142ae9075c3638308f87aeae81a7a8d0380103301adbb851468e37b6",
 	"novidades": {
-		"pt_BR": "Serviços novos com melhorias, incêndios, vias com mais faixas num sentido e tela cheia.",
-		"en": "New services with upgrades, fires, roads with more lanes in one direction and fullscreen.",
-		"zh_CN": "全新的服务建筑与升级、火灾、双向车道数可不同的道路，以及全屏模式。"
+		"pt_BR": "Pessoas andando na cidade, serviços grandes e protegidos, cruzamentos editados via por via e clique nos serviços com a Info.",
+		"en": "People walking in the city, large and protected services, intersections edited approach by approach, and service clicks that open the Info view.",
+		"zh_CN": "城市里有了行人，服务建筑更大且受保护，路口可逐个入口编辑，点击服务建筑会打开信息视图。"
 	}
 }
