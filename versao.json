@@ -1,12 +1,12 @@
 {
-	"versao": "0.11.0",
+	"versao": "0.12.0",
 	"motor": "4.8.0",
-	"arquivo": "RubyCity-0.11.0.pck",
-	"tamanho": 4126292,
-	"sha256": "f02ecdf95529e18b0e27952f3dfff19d5ef431b21cd716e83c483df8a11f5081",
+	"arquivo": "RubyCity-0.12.0.pck",
+	"tamanho": 4250132,
+	"sha256": "cc86bb4d1076d471d02f36a7ebd1877e011633c2a4ba01e5888a0af6a492c4e0",
 	"novidades": {
-		"pt_BR": "Caminhões de lixo de verdade, e a prefeitura tem custo: cada morador acima de 1.000 custa 7 rubis por mês.",
-		"en": "Real garbage trucks, and city hall now has a cost: each resident above 1,000 costs 7 rubies a month.",
-		"zh_CN": "真正的垃圾车上路收垃圾；城市管理开始收费：超过 1000 名居民后，每多一人每月 7 露比。"
+		"pt_BR": "Serviços novos com melhorias, incêndios, vias com mais faixas num sentido e tela cheia.",
+		"en": "New services with upgrades, fires, roads with more lanes in one direction and fullscreen.",
+		"zh_CN": "全新的服务建筑与升级、火灾、双向车道数可不同的道路，以及全屏模式。"
 	}
 }
