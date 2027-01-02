@@ -1,12 +1,12 @@
 {
-	"versao": "0.14.1",
+	"versao": "0.15.0",
 	"motor": "4.8.0",
-	"arquivo": "RubyCity-0.14.1.pck",
-	"tamanho": 4469980,
-	"sha256": "c42d31be781d24b8fbb44ab95c5a37ab43c73a2c6c782441ad868deef9ff0357",
+	"arquivo": "RubyCity-0.15.0.pck",
+	"tamanho": 10755092,
+	"sha256": "d41bafa15f5b5b91a7aba20765772f0576bbf0409f23536517f421be9f2334b8",
 	"novidades": {
-		"pt_BR": "Clicar num carro volta a abrir só o cartão dele. A visão de dentro fica no botão Ver de dentro.",
-		"en": "Clicking a car only opens its card again. The inside view is on the Ride inside button.",
-		"zh_CN": "点击车辆又只会打开它的卡片。车内视角请用“车内视角”按钮。"
+		"pt_BR": "Tutorial com imagens (F1), rampas de autoestrada fáceis, escolha de dificuldade, quarteirões do tamanho que você quiser e mata que recua.",
+		"en": "Picture tutorial (F1), easy highway ramps, choice of difficulty, blocks in the size you want and forests that recede.",
+		"zh_CN": "图文教程（F1）、更容易修建的高速匝道、难度选择、可自定大小的街区，以及会后退的森林。"
 	}
 }
