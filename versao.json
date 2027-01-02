@@ -1,12 +1,12 @@
 {
-	"versao": "0.15.0",
+	"versao": "0.16.0",
 	"motor": "4.8.0",
-	"arquivo": "RubyCity-0.15.0.pck",
-	"tamanho": 10755092,
-	"sha256": "d41bafa15f5b5b91a7aba20765772f0576bbf0409f23536517f421be9f2334b8",
+	"arquivo": "RubyCity-0.16.0.pck",
+	"tamanho": 10741076,
+	"sha256": "844b30854ba93b99c48d771de88c6b531c93dfd1b9e9dec48c5123e31c764ce7",
 	"novidades": {
-		"pt_BR": "Tutorial com imagens (F1), rampas de autoestrada fáceis, escolha de dificuldade, quarteirões do tamanho que você quiser e mata que recua.",
-		"en": "Picture tutorial (F1), easy highway ramps, choice of difficulty, blocks in the size you want and forests that recede.",
-		"zh_CN": "图文教程（F1）、更容易修建的高速匝道、难度选择、可自定大小的街区，以及会后退的森林。"
+		"pt_BR": "Vias e rampas mais fáceis de construir, asfalto novo, demolir e atualizar seguindo o caminho, e lotes nos cruzamentos de três ruas.",
+		"en": "Roads and ramps that are easier to build, new asphalt, demolish and upgrade that follow the route, and lots at three-way intersections.",
+		"zh_CN": "道路和匝道更容易修建，全新路面，拆除和升级会沿路线进行，三岔路口也有地块。"
 	}
 }
